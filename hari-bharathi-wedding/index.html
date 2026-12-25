@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>சுபமுகூர்த்த திருமண அழைப்பிதழ் - ஹரி சிவா & பாரதி</title>
+    <meta name="description" content="Er R.ஹரி சிவா B.E & S.பாரதி B.Sc D.Pharm இல்லத் திருமண விழா (11.02.2027 - நாட்டரசன் கோட்டை). குடும்ப சகிதமாக அன்போடு அழைக்கின்றோம்!">
+
+    <!-- WhatsApp & Social Media Rich Card Preview (Open Graph) -->
+    <meta property="og:site_name" content="ஹரி சிவா & பாரதி திருமண அழைப்பிதழ்">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="சுபமுகூர்த்த திருமண அழைப்பிதழ் 🪔✨">
+    <meta property="og:description" content="Er R.ஹரி சிவா B.E & S.பாரதி B.Sc D.Pharm இல்லத் திருமண விழா (11.02.2027 - நாட்டரசன் கோட்டை). குடும்ப சகிதமாக அன்போடு அழைக்கின்றோம்! 💌">
+    <meta property="og:url" content="https://hari-bharathi-wedding-hari-bharathi-ruddy.vercel.app/">
+    <meta property="og:image" content="https://hari-bharathi-wedding-hari-bharathi-ruddy.vercel.app/preview.jpg?v=10">
+    <meta property="og:image:secure_url" content="https://hari-bharathi-wedding-hari-bharathi-ruddy.vercel.app/preview.jpg?v=10">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="ஹரி சிவா & பாரதி திருமண அழைப்பிதழ்">
+
+    <!-- Schema.org / Android WhatsApp Fallback -->
+    <meta itemprop="name" content="சுபமுகூர்த்த திருமண அழைப்பிதழ் 🪔✨">
+    <meta itemprop="description" content="Er R.ஹரி சிவா B.E & S.பாரதி B.Sc D.Pharm இல்லத் திருமண விழா (11.02.2027 - நாட்டரசன் கோட்டை).">
+    <meta itemprop="image" content="https://hari-bharathi-wedding-hari-bharathi-ruddy.vercel.app/preview.jpg?v=10">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="சுபமுகூர்த்த திருமண அழைப்பிதழ் 🪔✨">
+    <meta name="twitter:description" content="Er R.ஹரி சிவா B.E & S.பாரதி B.Sc D.Pharm இல்லத் திருமண விழா (11.02.2027 - நாட்டரசன் கோட்டை).">
+    <meta name="twitter:image" content="https://hari-bharathi-wedding-hari-bharathi-ruddy.vercel.app/preview.jpg?v=10">
+
+    <link href="https://fonts.googleapis.com/css2?family=Mukta+Malar:wght@500;600;700;800&family=Yatra+One&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --gold: #f59e0b;
+            --gold-bright: #fef08a;
+            --border-gold: #d4af37;
+            --card-surface: rgba(20, 8, 3, 0.96);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Mukta Malar', 'Latha', 'Nirmala UI', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            height: 100%;
+            height: 100dvh;
+            overflow: hidden;
+            background-color: #0d0502;
+            color: #ffffff;
+            text-align: center;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 6px;
+        }
+
+        /* 1. கவர் திரை */
+        #screen-1 {
+            position: fixed;
+            inset: 0;
+            background: linear-gradient(rgba(10, 3, 1, 0.72), rgba(10, 3, 1, 0.95)), #140803;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            padding: 15px;
+        }
+
+        .cover-box {
+            border: 2px double var(--gold);
+            padding: 26px 18px;
+            border-radius: 16px;
+            background: rgba(15, 6, 2, 0.95);
+            backdrop-filter: blur(8px);
+            max-width: 420px;
+            width: 100%;
+            box-shadow: 0 0 30px rgba(245, 158, 11, 0.5);
+        }
+
+        /* 2. திரை 2: மீனாட்சி திரை & Video Frame */
+        #screen-2 {
+            position: fixed;
+            inset: 0;
+            background: rgba(8, 3, 1, 0.98);
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9998;
+            padding: 12px;
+        }
+
+        .divine-card-box {
+            border: 2px solid var(--border-gold);
+            padding: 12px;
+            border-radius: 16px;
+            background: rgba(22, 9, 3, 0.96);
+            max-width: 420px;
+            width: 100%;
+            box-shadow: 0 0 30px rgba(245, 158, 11, 0.5);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-height: 96dvh;
+        }
+
+        .divine-media-frame {
+            width: 100%;
+            height: 38dvh;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 2px solid var(--gold);
+            margin: 6px 0;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.8);
+            background: #000;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .divine-media-frame img, .divine-media-frame video {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+            position: absolute;
+            inset: 0;
+            transition: opacity 0.8s ease;
+        }
+
+        #divine_video { opacity: 0; z-index: 2; }
+        #divine_photo { z-index: 1; }
+
+        .video-control-btn {
+            position: absolute;
+            bottom: 8px;
+            right: 8px;
+            z-index: 10;
+            background: rgba(0, 0, 0, 0.78);
+            border: 1px solid var(--gold);
+            color: var(--gold-bright);
+            padding: 5px 12px;
+            border-radius: 14px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: none;
+        }
+
+        .open-btn {
+            margin-top: 10px;
+            padding: 12px 28px;
+            background: linear-gradient(135deg, #f59e0b, #b45309);
+            color: #000;
+            font-weight: 800;
+            font-size: 1.08rem;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.6);
+            animation: pulse 1.8s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.04); }
+        }
+
+        #music-btn {
+            position: fixed;
+            top: 12px;
+            right: 12px;
+            z-index: 10000;
+            background: var(--gold);
+            color: #000;
+            border: none;
+            border-radius: 50%;
+            width: 42px;
+            height: 42px;
+            cursor: pointer;
+            font-size: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.7);
+            display: none;
+        }
+
+        .app-wrapper {
+            max-width: 460px;
+            width: 100%;
+            height: 100%;
+            height: 98dvh;
+            margin: auto;
+            display: none;
+        }
+
+        .step-page {
+            display: none;
+            border: 1.5px solid var(--border-gold);
+            border-radius: 16px;
+            padding: 8px 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.9);
+            height: 100%;
+            flex-direction: column;
+            justify-content: space-between;
+            background: #140803;
+            position: relative;
+        }
+
+        .step-page.active { display: flex; }
+
+        .slide-photo-banner {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            max-height: 24dvh;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1.5px solid var(--gold);
+            margin-bottom: 4px;
+            background: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.7);
+        }
+
+        .slide-photo-banner-compact {
+            width: 100%;
+            height: 14dvh;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1.5px solid var(--gold);
+            margin-bottom: 4px;
+            background: #000;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.7);
+        }
+
+        .slide-photo-banner img,
+        .slide-photo-banner-compact img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .page-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: var(--card-surface);
+            padding: 8px 10px;
+            border-radius: 12px;
+            border: 1px solid rgba(245, 158, 11, 0.45);
+            overflow-y: auto;
+        }
+
+        .page-content-full {
+            padding: 10px 10px;
+            justify-content: space-around;
+        }
+
+        .symbol { font-size: 1.45rem; color: var(--gold); margin-bottom: 2px; }
+
+        h2, h3 {
+            color: var(--gold);
+            font-family: 'Yatra One', sans-serif;
+            margin-bottom: 6px;
+            font-size: 1.3rem;
+            letter-spacing: 0.3px;
+        }
+
+        .couple-name {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--gold-bright);
+            margin: 3px 0;
+        }
+
+        .parents-info {
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: #f8fafc;
+            line-height: 1.45;
+        }
+
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 6px;
+            border-top: 1px dashed var(--gold);
+            padding-top: 6px;
+            flex-shrink: 0;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #991b1b, #700000);
+            color: #fff;
+            padding: 8px 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            border: 1px solid var(--gold);
+            cursor: pointer;
+            font-size: 0.92rem;
+            display: inline-block;
+        }
+
+        .btn-prev { background: rgba(55, 55, 55, 0.95); border-color: #999; }
+        .btn-wa { background: #25D366; border: none; color: #fff; }
+
+        .rsvp-interactive-btn {
+            width: 100%;
+            background: rgba(32, 14, 6, 0.98);
+            border: 1.5px solid var(--gold);
+            padding: 7px 9px;
+            border-radius: 8px;
+            margin: 3px 0;
+            text-align: left;
+            cursor: pointer;
+            font-size: 0.88rem;
+            color: var(--gold-bright);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-shrink: 0;
+        }
+
+        .timer { display: flex; justify-content: center; gap: 6px; margin: 8px 0; }
+        .timer-unit {
+            background: rgba(35, 10, 5, 0.95);
+            color: var(--gold-bright);
+            padding: 5px 7px;
+            border-radius: 8px;
+            min-width: 52px;
+            border: 1.5px solid var(--gold);
+            font-size: 0.78rem;
+            font-weight: 700;
+        }
+        .timer-unit span { font-size: 1.25rem; font-weight: 800; display: block; color: var(--gold); }
+
+        .clear-input-box {
+            width: 100% !important;
+            padding: 7px 10px !important;
+            margin: 3px 0 !important;
+            border: 2px solid var(--gold) !important;
+            border-radius: 8px !important;
+            background: #110502 !important;
+            color: #ffffff !important;
+            font-size: 0.92rem !important;
+            outline: none;
+            flex-shrink: 0;
+        }
+
+        .hashtag {
+            display: inline-block;
+            background: rgba(245, 158, 11, 0.22);
+            border: 1px dashed var(--gold);
+            padding: 3px 10px;
+            font-weight: 800;
+            color: var(--gold-bright);
+            border-radius: 12px;
+            margin: 4px 0;
+            font-size: 0.92rem;
+        }
+
+        .page-indicator { font-size: 0.88rem; color: #f1f5f9; font-weight: 700; }
+
+        .heritage-wisdom-card {
+            background: rgba(35, 12, 5, 0.95);
+            border: 1px dashed var(--gold);
+            border-radius: 8px;
+            padding: 8px;
+            margin: 4px 0;
+            text-align: left;
+        }
+        .heritage-wisdom-card p { font-size: 0.88rem; line-height: 1.45; color: #ffffff; }
+        .saiva-quote { color: var(--gold-bright); font-weight: 800; font-size: 0.92rem; margin-top: 4px; display: block; text-align: center; }
+
+        /* பக்கம் 7 பேருந்து வழித்தடம் (Scroll இல்லாமல் ஒரே திரையில்) */
+        .bus-card {
+            width: 100%;
+            background: rgba(35, 12, 5, 0.95);
+            border: 1.5px solid var(--gold);
+            border-radius: 10px;
+            padding: 8px 10px;
+            margin: 4px 0;
+            text-align: left;
+            line-height: 1.38;
+        }
+        .bus-card-title {
+            color: var(--gold-bright);
+            font-size: 0.94rem;
+            font-weight: 800;
+            border-bottom: 1px dashed rgba(245, 158, 11, 0.6);
+            padding-bottom: 3px;
+            margin-bottom: 4px;
+        }
+        .bus-detail { font-size: 0.84rem; color: #ffffff; font-weight: 600; }
+        .bus-time-badge {
+            display: inline-block;
+            background: rgba(245, 158, 11, 0.22);
+            border: 1px solid var(--gold);
+            color: var(--gold-bright);
+            padding: 3px 6px;
+            border-radius: 6px;
+            font-size: 0.86rem;
+            font-weight: 800;
+            margin-top: 3px;
+        }
+
+        /* பக்கம் 8 சுற்றுலா வழிகாட்டி படம் + Zoom */
+        .tour-image-frame {
+            width: 100%;
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #000;
+            border-radius: 10px;
+            border: 1.5px solid var(--gold);
+            overflow: hidden;
+            margin-top: 4px;
+            cursor: zoom-in;
+        }
+        .tour-image-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+        /* Zoom Modal */
+        #zoom-modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.96);
+            z-index: 30000;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            overflow: auto;
+        }
+        #zoom-modal img {
+            max-width: 100%;
+            max-height: 82dvh;
+            object-fit: contain;
+            border: 2px solid var(--gold);
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        .zoom-close-btn {
+            position: fixed;
+            top: 14px;
+            right: 14px;
+            background: #991b1b;
+            color: #fff;
+            border: 2px solid var(--gold);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            font-weight: 800;
+            cursor: pointer;
+            z-index: 30001;
+        }
+
+        .loras-brand-card {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid var(--gold);
+            padding: 6px 8px;
+            border-radius: 10px;
+            margin-top: 4px;
+            width: 100%;
+        }
+        .loras-logo-container { display: flex; align-items: center; justify-content: center; gap: 4px; margin-bottom: 2px; }
+        .loras-logo-img { max-height: 36px; width: auto; object-fit: contain; cursor: pointer; }
+
+        #admin-modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.96);
+            z-index: 20000;
+            overflow-y: auto;
+            padding: 10px;
+        }
+        .modal-content {
+            background: #1c0e08;
+            color: var(--gold-bright);
+            border: 2px solid var(--gold);
+            max-width: 440px;
+            margin: 5px auto 40px auto;
+            padding: 14px;
+            border-radius: 12px;
+            text-align: left;
+        }
+        .modal-content label { display: block; margin-top: 6px; font-size: 0.85rem; color: #e2e8f0; font-weight: 600; }
+    </style>
+</head>
+<body>
+
+    <audio id="audio-player" loop playsinline preload="auto"></audio>
+    <button id="music-btn" onclick="toggleAudio()">🔊</button>
+
+    <!-- 1. கவர் திரை -->
+    <div id="screen-1">
+        <div class="cover-box">
+            <div class="symbol">🕉️ || 卐 || 🕉️</div>
+            <p style="color: var(--gold); font-size: 1.2rem; margin-bottom: 6px; font-weight: 800;">ஸ்ரீ மகா கணபதி துணை</p>
+            <h2 style="font-size: 1.7rem; margin-bottom: 8px;">திருமண அழைப்பிதழ்</h2>
+            <p style="margin-top: 8px; font-size: 1.05rem; color: #fef3c7; font-weight: 700;">அன்புடையீர் வணக்கம்,</p>
+            <p style="margin-top: 4px; line-height: 1.5; color: #ffffff; font-size: 0.98rem; font-weight: 600;">தொன்மைத் தமிழரின் மரபு தழைக்க நிகழும் எங்கள் இல்லத் திருமண விழாவிற்குத் தங்களை அன்போடு அழைக்கின்றோம்!</p>
+            <button class="open-btn" onclick="goToScreen2()">அழைப்பிதழ் காண்க 💌</button>
+        </div>
+    </div>
+
+    <!-- 2. திரை 2: மீனாட்சி படம் & Video + Play/Pause Button -->
+    <div id="screen-2">
+        <div class="divine-card-box">
+            <div class="symbol" style="font-size: 1.3rem;">🪔 || மதுரை மீனாட்சி || 🪔</div>
+            <h3 style="margin-bottom: 2px; font-size: 1.15rem;">அருள்மிகு மீனாட்சி சுந்தரேஸ்வரர் துணை</h3>
+            
+            <div class="divine-media-frame">
+                <img id="divine_photo" 
+                     src="meenakshi.jpeg" 
+                     alt="மதுரை மீனாட்சி சுந்தரேஸ்வரர்">
+                
+                <video id="divine_video" loop muted playsinline webkit-playsinline preload="auto">
+                    <source src="video1.mp4" type="video/mp4">
+                    <source src="video1.webm" type="video/webm">
+                </video>
+
+                <button id="vid_ctrl_btn" class="video-control-btn" onclick="toggleVideoPlayback()">⏸️ Pause</button>
+            </div>
+
+            <p style="color: var(--gold-bright); font-size: 0.95rem; line-height: 1.4; margin: 4px 0 6px 0; font-weight: 700;">
+                இறையருள் சூழ நிகழும் மங்களகரமான சுபமுகூர்த்த நன்னாள் திருமண அழைப்பிதழ்!
+            </p>
+
+            <button class="open-btn" onclick="goToMainInvitation()" style="margin-top: 2px; padding: 10px 26px; font-size: 1.02rem;">அழைப்பிதழ் காண்க 💌</button>
+        </div>
+    </div>
+
+    <!-- 3. அழைப்பிதழ் பக்கங்கள் (மொத்தம் 8 பக்கங்கள்) -->
+    <div class="app-wrapper" id="main-app">
+        
+        <!-- பக்கம் 1 -->
+        <div class="step-page active" id="page-1">
+            <div class="slide-photo-banner">
+                <img src="bg1.jpg" alt="மதுரை பொற்றாமரைக்குளம்">
+            </div>
+            <div class="page-content">
+                <div class="symbol">🪔</div>
+                <h2>திருமண அழைப்பிதழ்</h2>
+                <p style="font-size: 0.98rem; line-height: 1.5; color: #ffffff; font-weight: 600;">
+                    மதுரை மீனாட்சி சுந்தரேஸ்வரர் திருவருளால் நிகழும் மங்கல கரமான சுபமுகூர்த்த நன்னாள் விழா<br>
+                    <strong style="color: var(--gold-bright); font-size: 1.04rem;">இடம்: நாட்டரசன் கோட்டை, சிவகங்கை</strong>
+                </p>
+                <div class="hashtag" id="disp_hashtag">#HariWedsBharathi</div>
+                <div class="timer">
+                    <div class="timer-unit"><span id="days">00</span>நாட்கள்</div>
+                    <div class="timer-unit"><span id="hours">00</span>மணி</div>
+                    <div class="timer-unit"><span id="mins">00</span>நிமிடம்</div>
+                    <div class="timer-unit"><span id="secs">00</span>வினாடி</div>
+                </div>
+                <button onclick="addToCalendar()" class="btn" style="margin-top: 4px; padding: 7px 14px; font-size: 0.88rem;">📅 Add to Calendar</button>
+            </div>
+            <div class="nav-footer">
+                <span class="page-indicator">பக்கம் 1 / 8</span>
+                <button class="btn" onclick="showPage(2)">அடுத்து 👉</button>
+            </div>
+        </div>
+
+        <!-- பக்கம் 2 -->
+        <div class="step-page" id="page-2">
+            <div class="slide-photo-banner">
+                <img id="disp_couple_banner" src="bg2.jpg" alt="மணமக்கள்">
+            </div>
+            <div class="page-content">
+                <div class="symbol">💍</div>
+                <h3>மணமக்கள் விவரம்</h3>
+                <div class="couple-name" id="disp_groom">Er R.ஹரி சிவா B.E</div>
+                <p class="parents-info" id="disp_groomParents">தெய்வத்திரு S.இராமநாதன் - திருமதி R.கார்த்திகை ராணி</p>
+                <div style="font-size: 1.08rem; color: var(--gold); font-weight: 800; margin: 6px 0;">இணை பிரியா இணையர்</div>
+                <div class="couple-name" id="disp_bride">S.பாரதி B.Sc D.Pharm</div>
+                <p class="parents-info" id="disp_brideParents">திரு S.சோமசுந்தரம் - திருமதி S.விஜயலட்சுமி</p>
+            </div>
+            <div class="nav-footer">
+                <button class="btn btn-prev" onclick="showPage(1)">👈 முந்தையது</button>
+                <span class="page-indicator">பக்கம் 2 / 8</span>
+                <button class="btn" onclick="showPage(3)">அடுத்து 👉</button>
+            </div>
+        </div>
+
+        <!-- பக்கம் 3 -->
+        <div class="step-page" id="page-3">
+            <div class="slide-photo-banner">
+                <img src="bg3.jpeg" alt="நிகழ்ச்சி நிரல் படம்">
+            </div>
+            <div class="page-content" style="text-align: center; width: 100%; padding: 10px 8px;">
+                <div class="symbol">📜</div>
+                <h3 style="font-size: 1.4rem; margin-bottom: 6px; color: var(--gold);">நிகழ்ச்சி நிரல்</h3>
+                <div style="margin-top: 2px; line-height: 1.5; width: 100%;">
+                    <p style="font-size: 1.02rem; color: #e2e8f0; font-weight: 700;">💍 நிச்சயதார்த்தம் & வரவேற்பு:</p>
+                    <p style="margin-top: 2px;">
+                        <span id="disp_reception" style="color: var(--gold-bright); font-size: 1.35rem; font-weight: 800; letter-spacing: 0.6px;">13.12.2026</span>
+                    </p>
+                    
+                    <hr style="margin: 8px 0; border: 0.8px dashed var(--gold);">
+                    
+                    <p style="font-size: 1.02rem; color: #e2e8f0; font-weight: 700;">🪢 சுபமுகூர்த்த நன்னாள்:</p>
+                    <p style="margin-top: 2px;">
+                        <span id="disp_muhurtham" style="color: var(--gold-bright); font-size: 1.25rem; font-weight: 800; line-height: 1.5; display: inline-block;">
+                            11.02.2027<br>தை மாதம் 28, வியாழக்கிழமை<br>காலை 09.00 - 10.23 மணிக்குள்
+                        </span>
+                    </p>
+                    
+                    <hr style="margin: 8px 0; border: 0.8px dashed var(--gold);">
+                    
+                    <p style="color: #fef08a; line-height: 1.45; font-weight: 700; font-size: 0.96rem;">
+                        🍽️ நிகழ்ச்சி நிறைவடைந்ததும், அனைவரும் தவறாமல் விருந்துண்டு வாழ்த்திச் செல்லுமாறு அன்புடன் கேட்டுக்கொள்கிறோம். 🙏
+                    </p>
+                </div>
+            </div>
+            <div class="nav-footer">
+                <button class="btn btn-prev" onclick="showPage(2)">👈 முந்தையது</button>
+                <span class="page-indicator">பக்கம் 3 / 8</span>
+                <button class="btn" onclick="showPage(4)">அடுத்து 👉</button>
+            </div>
+        </div>
+
+        <!-- பக்கம் 4 -->
+        <div class="step-page" id="page-4">
+            <div class="slide-photo-banner">
+                <img src="bg4.jpg" alt="தஞ்சைப் பெரிய கோவில்">
+            </div>
+            <div class="page-content">
+                <div class="symbol">📍</div>
+                <h3>திருமண மண்டபம்</h3>
+                <p>
+                    <strong id="disp_venue" style="color: var(--gold-bright); font-size: 1.1rem; line-height: 1.45;">கரிகால சோழிஸ்வரர் திருக்கோவில், நாட்டரசன் கோட்டை</strong><br>
+                    <span id="disp_address" style="font-size: 1rem; font-weight: 700; color: #f8fafc;">கல்யாணி திருமண மண்டபம், நாட்டரசன் கோட்டை</span>
+                </p>
+                <p style="margin: 8px 0 4px 0; font-size: 0.92rem; line-height: 1.45; color: #fde68a; font-weight: 600;">
+                    🚌 விரிவான பேருந்து வழித்தடம் மற்றும் நேரங்கள் <strong>பக்கம் 7</strong>-ல் கொடுக்கப்பட்டுள்ளது.
+                </p>
+                <a id="disp_mapLink" href="https://maps.app.goo.gl/5vGjmc7f8cbMRMmQ7" target="_blank" rel="noopener noreferrer" class="btn" style="margin-top: 8px; padding: 8px 18px; font-size: 0.94rem;">நேரடி Google Map வழி 🗺️</a>
+            </div>
+            <div class="nav-footer">
+                <button class="btn btn-prev" onclick="showPage(3)">👈 முந்தையது</button>
+                <span class="page-indicator">பக்கம் 4 / 8</span>
+                <button class="btn" onclick="showPage(5)">அடுத்து 👉</button>
+            </div>
+        </div>
+
+        <!-- பக்கம் 5 -->
+        <div class="step-page" id="page-5">
+            <div class="slide-photo-banner-compact">
+                <img src="bg5.jpeg" alt="கோவில் கோபுரம்">
+            </div>
+            <div class="page-content" style="width: 100%; justify-content: flex-start; padding: 6px 8px;">
+                <h3 style="margin-bottom: 3px; font-size: 1.12rem;">✉️ அழைப்பிதழ் வருகை உறுதிசெய்தல்</h3>
+
+                <select id="rsvp_target_phone" class="clear-input-box" style="font-weight: 700;">
+                    <option value="8838396667">📞 மணமகன் வீட்டார்</option>
+                    <option value="8675923747">📞 மணமகள் வீட்டார்</option>
+                </select>
+                
+                <input type="text" id="rsvp_name" class="clear-input-box" placeholder="👤 உங்கள் பெயர் (விருப்பமிருந்தால் மட்டும்)">
+                
+                <button class="rsvp-interactive-btn" onclick="quickSendRSVP('1. டிஜிட்டல் அழைப்பிதழ் பெற்றுக்கொண்டேன்')">
+                    <span>📱</span><span>1. டிஜிட்டல் அழைப்பிதழ் பெற்றுக்கொண்டேன்</span>
+                </button>
+                <button class="rsvp-interactive-btn" onclick="quickSendRSVP('2. அழைப்பிதழ் தபால் / நேரில் பெற்றுக்கொண்டேன்')">
+                    <span>💌</span><span>2. அழைப்பிதழ் தபால் / நேரில் பெற்றுக்கொண்டேன்</span>
+                </button>
+                
+                <textarea id="guest_wish" rows="2" class="clear-input-box" style="min-height: 52px; resize: none;" placeholder="✍️ மணமக்களுக்கு வாழ்த்துச் செய்தி தட்டச்சு செய்யவும்..."></textarea>
+                
+                <button onclick="sendWish()" class="btn" style="width: 100%; padding: 8px; margin-top: 4px; font-size: 0.96rem; flex-shrink: 0;">வாழ்த்தைத் தெரிவிக்க ✨</button>
+            </div>
+            <div class="nav-footer">
+                <button class="btn btn-prev" onclick="showPage(4)">👈 முந்தையது</button>
+                <span class="page-indicator">பக்கம் 5 / 8</span>
+                <button class="btn" onclick="handlePage5Next()">அடுத்து 👉</button>
+            </div>
+        </div>
+
+        <!-- பக்கம் 6 -->
+        <div class="step-page" id="page-6">
+            <div class="page-content page-content-full">
+                <div class="symbol" style="font-size: 1.6rem;">🌸</div>
+                <h2 style="font-size: 1.35rem;">நன்றி மடல்</h2>
+                
+                <p style="line-height: 1.5; font-size: 1rem; color: #ffffff; font-weight: 600;">
+                    தங்கள் வருகையே மணமக்களுக்கு ஆசி!<br>
+                    தங்கள் குடும்ப சகிதமாக வருகை தந்து மணமக்களை வாழ்த்தி சிறப்பிக்குமாறு அன்போடு வேண்டுகிறோம்.
+                </p>
+
+                <div class="heritage-wisdom-card">
+                    <p>
+                        <strong>"திங்களைப் போற்றுதும் மாமழை போற்றுதும்!"</strong> — இரண்டாயிரம் ஆண்டுகளுக்கு முந்தைய சிலப்பதிகாரக் காலந்தொட்டே தமிழர் திருமணம் இயற்கையை வணங்கித் தொடங்கியது.
+                    </p>
+                    <span class="saiva-quote">"சைவமும் தமிழும் தழைத்தோங்குக”. 🌿</span>
+                </div>
+
+                <p style="font-weight: 800; color: var(--gold-bright); font-size: 1.05rem;">
+                    இங்ஙனம்,<br>இருவீட்டார் மற்றும் உறவினர்கள்
+                </p>
+
+                <div style="width: 100%; margin: 2px 0;">
+                    <button onclick="shareStatus()" class="btn btn-wa" style="width: 100%; padding: 8px; font-size: 0.95rem;">WhatsApp-ல் பகிர 📲</button>
+                </div>
+
+                <div class="loras-brand-card">
+                    <div class="loras-logo-container">
+                        <img id="disp_logo_img" 
+                             src="logo.png" 
+                             onclick="checkAdminPassword()" 
+                             title="Admin Panel திறக்க LORAS லோகோவைத் தொடவும்"
+                             class="loras-logo-img" 
+                             alt="LORAS Logo">
+                    </div>
+                    <p style="font-size: 0.78rem; color: #334155; margin: 1px 0 3px 0; font-weight: 700;">Digital Web Invitation உருவாக்க தொடர்பு கொள்ளவும்:</p>
+                    <a id="disp_loras_wa" href="https://wa.me/918838396667?text=Hello%20LORAS%20Engineering,%20I%20want%20to%20create%20a%20Digital%20Invitation" target="_blank" class="btn btn-wa" style="padding: 4px 10px; font-size: 0.8rem; display: inline-block;">💬 WhatsApp: 8838396667</a>
+                </div>
+            </div>
+            <div class="nav-footer">
+                <button class="btn btn-prev" onclick="showPage(5)">👈 முந்தையது</button>
+                <span class="page-indicator">பக்கம் 6 / 8</span>
+                <button class="btn" onclick="showPage(7)">அடுத்து 👉</button>
+            </div>
+        </div>
+
+        <!-- பக்கம் 7 -->
+        <div class="step-page" id="page-7">
+            <div class="page-content" style="justify-content: space-evenly; padding: 8px 8px; overflow: hidden;">
+                <div>
+                    <div class="symbol" style="font-size: 1.25rem; margin-bottom: 0;">🚌</div>
+                    <h2 style="font-size: 1.18rem; margin-bottom: 4px;">பேருந்து வழித்தடம் & நேரங்கள்</h2>
+                </div>
+
+                <div style="width: 100%;">
+                    <div class="bus-card">
+                        <div class="bus-card-title">1. மதுரை மாட்டுத்தாவணி → நாட்டரசன் கோட்டை</div>
+                        <div class="bus-detail">
+                            <strong>Bus Route:</strong> தொண்டி பேருந்து<br>
+                            <strong>Stop:</strong> நாட்டரசன் கோட்டை விலக்கு (அ) தண்ணீர் பந்தல்<br>
+                            <strong>நேரம் (காலை):</strong><br>
+                            <span class="bus-time-badge">5:10, 5:30, 6:10, 6:30, 6:45, 7:00, 7:30, 7:50</span>
+                        </div>
+                    </div>
+
+                    <div class="bus-card">
+                        <div class="bus-card-title">2. சிவகங்கை → நாட்டரசன் கோட்டை</div>
+                        <div class="bus-detail">
+                            <strong>Bus Route:</strong> காளையார்கோவில் வழி<br>
+                            <strong>பேருந்து நேரம் (காலை):</strong><br>
+                            <span class="bus-time-badge">7:15, 7:30, 8:30</span>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="https://maps.app.goo.gl/5vGjmc7f8cbMRMmQ7" target="_blank" rel="noopener noreferrer" class="btn" style="padding: 6px 14px; font-size: 0.82rem; margin-top: 2px;">நேரடி Google Map வழி 🗺️</a>
+            </div>
+            <div class="nav-footer">
+                <button class="btn btn-prev" onclick="showPage(6)">👈 முந்தையது</button>
+                <span class="page-indicator">பக்கம் 7 / 8</span>
+                <button class="btn" onclick="showPage(8)">அடுத்து 👉</button>
+            </div>
+        </div>
+
+        <!-- பக்கம் 8 -->
+        <div class="step-page" id="page-8">
+            <div class="page-content" style="padding: 8px; justify-content: space-between;">
+                <h3 style="font-size: 1.15rem; margin-bottom: 2px;">🗺️ நாட்டரசன் கோட்டை சுற்றுலா வழிகாட்டி</h3>
+                <p style="font-size: 0.78rem; color: var(--gold-bright); margin-bottom: 2px;">(படத்தைத் தொட்டால் பெரிதாக / Zoom செய்து பார்க்கலாம்)</p>
+                
+                <div class="tour-image-frame" onclick="openZoomModal()">
+                    <img id="tour_guide_img"
+                         src="tour.jpg" 
+                         onerror="tryImageFallback(this, ['tour.png', 'tour.jpeg', 'guide.jpg', 'guide.png'])" 
+                         alt="நாட்டரசன் கோட்டை சுற்றுலா வழிகாட்டி">
+                </div>
+
+                <a id="tour_download_link" 
+                   href="tour.jpg" 
+                   download="Nattarasankottai_Tour_Guide.jpg" 
+                   onclick="downloadTourGuide(event)"
+                   class="btn" 
+                   style="width: 100%; margin-top: 6px; padding: 8px 10px; font-size: 0.86rem; background: linear-gradient(135deg, #d97706, #b45309); color: #000; font-weight: 800;">
+                    📥 சுற்றுலா வழிகாட்டி download செய்ய இங்கே click செய்யவும்
+                </a>
+            </div>
+            <div class="nav-footer">
+                <button class="btn btn-prev" onclick="showPage(7)">👈 முந்தையது</button>
+                <span class="page-indicator">பக்கம் 8 / 8</span>
+                <button class="btn" onclick="showPage(1)">முதல் பக்கம் 🔄</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Fullscreen Zoom Modal (பக்கம் 8) -->
+    <div id="zoom-modal" onclick="closeZoomModal(event)">
+        <button class="zoom-close-btn" onclick="closeZoomModal(event, true)">✖ மூடவும்</button>
+        <img id="zoom_img_view" src="tour.jpg" alt="Zoomed Tour Guide">
+        <div style="margin-top: 12px; display: flex; gap: 10px;">
+            <button class="btn" onclick="zoomImage(0.3, event)">➕ Zoom In</button>
+            <button class="btn btn-prev" onclick="zoomImage(-0.3, event)">➖ Zoom Out</button>
+            <button class="btn" onclick="downloadTourGuide(event)">📥 Download</button>
+        </div>
+    </div>
+
+    <!-- Admin Master Control Panel (Password Protected) -->
+    <div id="admin-modal">
+        <div class="modal-content">
+            <h3 style="color: var(--gold); font-size: 1.15rem; border-bottom: 1px dashed var(--gold); padding-bottom: 4px;">⚙️ Admin Master Control Panel</h3>
+            
+            <label>1. மணமகன் பெயர் & படிப்பு:</label>
+            <input type="text" id="inp_groom" class="clear-input-box" value="Er R.ஹரி சிவா B.E">
+
+            <label>2. மணமகன் பெற்றோர் பெயர்:</label>
+            <input type="text" id="inp_groomParents" class="clear-input-box" value="தெய்வத்திரு S.இராமநாதன் - திருமதி R.கார்த்திகை ராணி">
+
+            <label>3. மணமகள் பெயர் & படிப்பு:</label>
+            <input type="text" id="inp_bride" class="clear-input-box" value="S.பாரதி B.Sc D.Pharm">
+
+            <label>4. மணமகள் பெற்றோர் பெயர்:</label>
+            <input type="text" id="inp_brideParents" class="clear-input-box" value="திரு S.சோமசுந்தரம் - திருமதி S.விஜயலட்சுமி">
+
+            <label>5. திருமணத் தேதி & நேரம் (Calendar Picker):</label>
+            <input type="datetime-local" id="inp_targetDate" class="clear-input-box" value="2027-02-11T09:00">
+
+            <label>6. முகூர்த்த நாள் & நேரம் (Text Display):</label>
+            <input type="text" id="inp_muhurtham" class="clear-input-box" value="11.02.2027, தை மாதம் 28, வியாழக்கிழமை காலை 09.00 - 10.23 மணிக்குள்">
+
+            <label>7. வரவேற்பு நாள் & நேரம்:</label>
+            <input type="text" id="inp_reception" class="clear-input-box" value="13.12.2026">
+
+            <label>8. திருமண கோவில் / இடம்:</label>
+            <input type="text" id="inp_venue" class="clear-input-box" value="கரிகால சோழிஸ்வரர் திருக்கோவில், நாட்டரசன் கோட்டை">
+
+            <label>9. மண்டபம் பெயர்:</label>
+            <input type="text" id="inp_address" class="clear-input-box" value="கல்யாணி திருமண மண்டபம், நாட்டரசன் கோட்டை">
+
+            <label>10. Google Map Link:</label>
+            <input type="text" id="inp_mapLink" class="clear-input-box" value="https://maps.app.goo.gl/5vGjmc7f8cbMRMmQ7">
+
+            <label>11. Wedding Hashtag:</label>
+            <input type="text" id="inp_hashtag" class="clear-input-box" value="#HariWedsBharathi">
+
+            <label>12. RSVP WhatsApp எண் - மணமகன் வீட்டார் (10 இலக்கம்):</label>
+            <input type="text" id="inp_phone" value="8838396667" class="clear-input-box">
+
+            <label>13. RSVP WhatsApp எண் - மணமகள் வீட்டார் (10 இலக்கம்):</label>
+            <input type="text" id="inp_phone2" value="8675923747" class="clear-input-box">
+
+            <label>14. HTML Popup நன்றிச் செய்தி:</label>
+            <textarea id="inp_autoReply" rows="3" class="clear-input-box">தங்கள் தகவலுக்கு நன்றி! தங்கள் வருகையை எதிர்பார்க்கிறோம். 🙏</textarea>
+
+            <div style="text-align: right; margin-top: 12px;">
+                <button onclick="closeAdminModal()" class="btn btn-prev" style="padding: 6px 12px;">ரத்து</button>
+                <button onclick="saveAdminData()" class="btn" style="padding: 6px 14px;">சேமிக்க 💾</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const audio = document.getElementById('audio-player');
+        let currentPhone = "8838396667";
+        let currentPhone2 = "8675923747";
+        let currentAutoReply = "தங்கள் தகவலுக்கு நன்றி! தங்கள் வருகையை எதிர்பார்க்கிறோம். 🙏";
+        let targetDateTime = new Date("2027-02-11T09:00:00+05:30").getTime();
+
+        let track1 = "song1.mp3";
+        let track2 = "song2.mp3";
+        let videoTimer = null;
+        let currentZoom = 1;
+
+        window.onload = function() {
+            checkUrlPayload();
+        };
+
+        function tryImageFallback(imgElement, alternatives) {
+            let currentIndex = parseInt(imgElement.getAttribute('data-fallback-index') || '0', 10);
+            if (currentIndex < alternatives.length) {
+                imgElement.setAttribute('data-fallback-index', currentIndex + 1);
+                imgElement.src = alternatives[currentIndex];
+            } else {
+                imgElement.onerror = null;
+            }
+        }
+
+        function playAudioFile(fileName) {
+            audio.pause();
+            audio.src = fileName;
+            audio.load();
+            let p = audio.play();
+            if (p !== undefined) {
+                p.then(() => {
+                    document.getElementById('music-btn').innerText = "🔊";
+                }).catch(() => {
+                    document.getElementById('music-btn').innerText = "🔇";
+                });
+            }
+        }
+
+        function goToScreen2() {
+            document.getElementById('screen-1').style.display = 'none';
+            document.getElementById('screen-2').style.display = 'flex';
+            document.getElementById('music-btn').style.display = 'block';
+
+            try { playAudioFile(track1); } catch (e) {}
+
+            try {
+                const v = document.getElementById('divine_video');
+                const p = document.getElementById('divine_photo');
+                const ctrlBtn = document.getElementById('vid_ctrl_btn');
+                if (v) {
+                    v.muted = true;
+                    v.currentTime = 0;
+                    v.play().then(() => {
+                        if (videoTimer) clearTimeout(videoTimer);
+                        videoTimer = setTimeout(() => {
+                            v.style.opacity = "1";
+                            if (p) p.style.opacity = "0";
+                            if (ctrlBtn) {
+                                ctrlBtn.style.display = "block";
+                                ctrlBtn.innerText = "⏸️ Pause";
+                            }
+                        }, 3000);
+                    }).catch(() => {
+                        if (p) p.style.opacity = "1";
+                    });
+                }
+            } catch (e) {}
+        }
+
+        function toggleVideoPlayback() {
+            const v = document.getElementById('divine_video');
+            const btn = document.getElementById('vid_ctrl_btn');
+            if (v.paused) {
+                v.play();
+                btn.innerText = "⏸️ Pause";
+            } else {
+                v.pause();
+                btn.innerText = "▶️ Play";
+            }
+        }
+
+        function goToMainInvitation() {
+            if (videoTimer) clearTimeout(videoTimer);
+            const v = document.getElementById('divine_video');
+            if (v) v.pause();
+
+            document.getElementById('screen-2').style.display = 'none';
+            document.getElementById('main-app').style.display = 'block';
+            showPage(1);
+
+            try { playAudioFile(track2); } catch (e) {}
+        }
+
+        function toggleAudio() {
+            if (audio.paused) {
+                audio.play();
+                document.getElementById('music-btn').innerText = "🔊";
+            } else {
+                audio.pause();
+                document.getElementById('music-btn').innerText = "🔇";
+            }
+        }
+
+        function showPage(num) {
+            for (let i = 1; i <= 8; i++) {
+                const p = document.getElementById(`page-${i}`);
+                if (p) p.style.display = 'none';
+            }
+            const activePage = document.getElementById(`page-${num}`);
+            if (activePage) activePage.style.display = 'flex';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        /* பக்கம் 8: Zoom & Download Functions */
+        function openZoomModal() {
+            const srcImg = document.getElementById('tour_guide_img');
+            const zoomImg = document.getElementById('zoom_img_view');
+            zoomImg.src = srcImg.src;
+            currentZoom = 1;
+            zoomImg.style.transform = 'scale(1)';
+            document.getElementById('zoom-modal').style.display = 'flex';
+        }
+
+        function closeZoomModal(event, forceClose) {
+            if (forceClose || event.target.id === 'zoom-modal') {
+                document.getElementById('zoom-modal').style.display = 'none';
+                currentZoom = 1;
+            }
+        }
+
+        function zoomImage(step, event) {
+            event.stopPropagation();
+            currentZoom = Math.min(Math.max(1, currentZoom + step), 3);
+            document.getElementById('zoom_img_view').style.transform = `scale(${currentZoom})`;
+        }
+
+        function downloadTourGuide(event) {
+            event.preventDefault();
+            event.stopPropagation();
+            const srcImg = document.getElementById('tour_guide_img');
+            const a = document.createElement('a');
+            a.href = srcImg.src;
+            a.download = 'Nattarasankottai_Tour_Guide.jpg';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+        }
+
+        function checkAdminPassword() {
+            const pwd = prompt("Admin Password உள்ளிடவும்:");
+            if (pwd === "Admin@2026#Secure") { 
+                document.getElementById('admin-modal').style.display = 'block'; 
+            } else if (pwd !== null && pwd.trim() !== "") { 
+                alert("தவறான Password!"); 
+            }
+        }
+
+        function closeAdminModal() { document.getElementById('admin-modal').style.display = 'none'; }
+
+        function updateRsvpDropdown() {
+            const sel = document.getElementById('rsvp_target_phone');
+            if (sel) {
+                sel.innerHTML = `
+                    <option value="${currentPhone}">📞 மணமகன் வீட்டார்</option>
+                    <option value="${currentPhone2}">📞 மணமகள் வீட்டார்</option>
+                `;
+            }
+        }
+
+        function saveAdminData() {
+            const data = {
+                groom: document.getElementById('inp_groom').value,
+                groomParents: document.getElementById('inp_groomParents').value,
+                bride: document.getElementById('inp_bride').value,
+                brideParents: document.getElementById('inp_brideParents').value,
+                targetDate: document.getElementById('inp_targetDate').value,
+                muhurtham: document.getElementById('inp_muhurtham').value,
+                reception: document.getElementById('inp_reception').value,
+                venue: document.getElementById('inp_venue').value,
+                address: document.getElementById('inp_address').value,
+                mapLink: document.getElementById('inp_mapLink').value,
+                hashtag: document.getElementById('inp_hashtag').value,
+                phone: document.getElementById('inp_phone').value.trim(),
+                phone2: document.getElementById('inp_phone2').value.trim(),
+                autoReply: document.getElementById('inp_autoReply').value.trim()
+            };
+
+            localStorage.setItem('weddingMasterDataHariBharathi', JSON.stringify(data));
+            applyDataToDOM(data);
+            closeAdminModal();
+            alert("அனைத்து விவரங்களும் சேமிக்கப்பட்டன!");
+        }
+
+        function applyDataToDOM(data) {
+            if (data.groom) { document.getElementById('disp_groom').innerText = data.groom; document.getElementById('inp_groom').value = data.groom; }
+            if (data.groomParents) { document.getElementById('disp_groomParents').innerText = data.groomParents; document.getElementById('inp_groomParents').value = data.groomParents; }
+            if (data.bride) { document.getElementById('disp_bride').innerText = data.bride; document.getElementById('inp_bride').value = data.bride; }
+            if (data.brideParents) { document.getElementById('disp_brideParents').innerText = data.brideParents; document.getElementById('inp_brideParents').value = data.brideParents; }
+            if (data.targetDate) {
+                document.getElementById('inp_targetDate').value = data.targetDate;
+                targetDateTime = new Date(data.targetDate).getTime();
+            }
+            if (data.muhurtham) { document.getElementById('disp_muhurtham').innerText = data.muhurtham; document.getElementById('inp_muhurtham').value = data.muhurtham; }
+            if (data.reception) { document.getElementById('disp_reception').innerText = data.reception; document.getElementById('inp_reception').value = data.reception; }
+            if (data.venue) { document.getElementById('disp_venue').innerText = data.venue; document.getElementById('inp_venue').value = data.venue; }
+            if (data.address) { document.getElementById('disp_address').innerText = data.address; document.getElementById('inp_address').value = data.address; }
+            if (data.mapLink) {
+                document.getElementById('disp_mapLink').href = data.mapLink;
+                document.getElementById('inp_mapLink').value = data.mapLink;
+            }
+            if (data.hashtag) { document.getElementById('disp_hashtag').innerText = data.hashtag; document.getElementById('inp_hashtag').value = data.hashtag; }
+            if (data.phone) { 
+                currentPhone = data.phone; 
+                document.getElementById('inp_phone').value = data.phone;
+                document.getElementById('disp_loras_wa').href = `https://wa.me/91${data.phone}?text=Hello,%20I%20want%20to%20create%20a%20Digital%20Invitation`;
+            }
+            if (data.phone2) {
+                currentPhone2 = data.phone2;
+                document.getElementById('inp_phone2').value = data.phone2;
+            }
+            if (data.autoReply) {
+                currentAutoReply = data.autoReply;
+                document.getElementById('inp_autoReply').value = data.autoReply;
+            }
+            updateRsvpDropdown();
+        }
+
+        function shareStatus() {
+            let shareUrl = "https://hari-bharathi-wedding-hari-bharathi-ruddy.vercel.app/?v=10";
+            window.open(`https://wa.me/?text=${encodeURIComponent(shareUrl)}`, '_blank');
+        }
+
+        function checkUrlPayload() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const invitePayload = urlParams.get('invite');
+
+            if (invitePayload) {
+                try {
+                    let decodedData = JSON.parse(decodeURIComponent(escape(atob(decodeURIComponent(invitePayload)))));
+                    applyDataToDOM(decodedData);
+                    return;
+                } catch(e) {}
+            }
+
+            const saved = localStorage.getItem('weddingMasterDataHariBharathi');
+            if (saved) applyDataToDOM(JSON.parse(saved));
+        }
+
+        setInterval(() => {
+            const now = new Date().getTime();
+            const diff = targetDateTime - now;
+            if (diff > 0) {
+                document.getElementById('days').innerText = String(Math.floor(diff / (1000 * 60 * 60 * 24))).padStart(2, '0');
+                document.getElementById('hours').innerText = String(Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))).padStart(2, '0');
+                document.getElementById('mins').innerText = String(Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60))).padStart(2, '0');
+                document.getElementById('secs').innerText = String(Math.floor((diff % (1000 * 60)) / 1000)).padStart(2, '0');
+            } else {
+                document.getElementById('days').innerText = "00";
+                document.getElementById('hours').innerText = "00";
+                document.getElementById('mins').innerText = "00";
+                document.getElementById('secs').innerText = "00";
+            }
+        }, 1000);
+
+        function getSelectedRsvpPhone() {
+            const sel = document.getElementById('rsvp_target_phone');
+            return (sel && sel.value) ? sel.value : currentPhone;
+        }
+
+        /* 1 அல்லது 2 RSVP பட்டனைத் தொட்டாலும் HTML Popup வந்து, அதன் பின் WhatsApp திறக்கும் */
+        function quickSendRSVP(opt) {
+            const name = document.getElementById('rsvp_name').value.trim();
+            const targetNo = getSelectedRsvpPhone();
+            const displayName = name ? name : 'அன்பான விருந்தினர்';
+
+            alert(currentAutoReply);
+
+            const msg = `வணக்கம்! திருமண அழைப்பு விவரம்:%0A%0A📌 நிலை: ${encodeURIComponent(opt)}%0A👤 பெயர்: ${encodeURIComponent(displayName)}%0Aமணமக்களை வாழ்த்த நிகழ்வில் கலந்துகொள்கிறோம்!`;
+            window.open(`https://wa.me/91${targetNo}?text=${msg}`, '_blank');
+        }
+
+        function handlePage5Next() {
+            const name = document.getElementById('rsvp_name').value.trim();
+            const targetNo = getSelectedRsvpPhone();
+            if (name) {
+                alert(currentAutoReply);
+                const msg = `வணக்கம்! திருமண அழைப்பிதழ் பார்த்தேன்.%0A👤 பெயர்: ${encodeURIComponent(name)}%0Aமணமக்களுக்கு வாழ்த்துகள்!`;
+                window.open(`https://wa.me/91${targetNo}?text=${msg}`, '_blank');
+            }
+            showPage(6);
+        }
+
+        /* வாழ்த்துச் செய்தி அனுப்பினாலும் HTML Popup வந்து, அதன் பின் WhatsApp திறக்கும் */
+        function sendWish() {
+            const wish = document.getElementById('guest_wish').value.trim();
+            const name = document.getElementById('rsvp_name').value.trim();
+            const targetNo = getSelectedRsvpPhone();
+            if (!wish) { 
+                alert("தயவுசெய்து வாழ்த்தை உள்ளிடவும்."); 
+                return; 
+            }
+
+            alert(currentAutoReply);
+
+            const msg = `மணமக்களுக்கு எங்கள் மனமார்ந்த நல்வாழ்த்துகள்! 💐%0Aவாழ்த்து: ${encodeURIComponent(wish)}${name ? ' - ' + encodeURIComponent(name) : ''}`;
+            window.open(`https://wa.me/91${targetNo}?text=${msg}`, '_blank');
+        }
+
+        function addToCalendar() {
+            const title = encodeURIComponent("ஹரி சிவா & பாரதி திருமண விழா");
+            const loc = encodeURIComponent("கரிகால சோழிஸ்வரர் திருக்கோவில், கல்யாணி திருமண மண்டபம், நாட்டரசன் கோட்டை");
+            
+            let d = new Date(targetDateTime);
+            let year = d.getUTCFullYear();
+            let month = String(d.getUTCMonth() + 1).padStart(2, '0');
+            let day = String(d.getUTCDate()).padStart(2, '0');
+            let hour = String(d.getUTCHours()).padStart(2, '0');
+            let min = String(d.getUTCMinutes()).padStart(2, '0');
+            let startFormatted = `${year}${month}${day}T${hour}${min}00Z`;
+
+            let endHour = String((d.getUTCHours() + 2) % 24).padStart(2, '0');
+            let endFormatted = `${year}${month}${day}T${endHour}${min}00Z`;
+
+            window.open(`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${startFormatted}/${endFormatted}&location=${loc}`, '_blank');
+        }
+    </script>
+</body>
+</html>
